@@ -1,0 +1,6 @@
+{
+  "id": "hermes-usage",
+  "name": "Hermes usage",
+  "description": "Shows the remaining Nous plan credit of the signed-in Hermes Agent in Paseo Usage.",
+  "requirements": { "paseo": ">=0.19.2" }
+}
